@@ -1,6 +1,6 @@
-# Running on Google Collaboratory
+# Running on Google Colaboratory
 
-#Acccess Google Collaboratory using below URL
+#Acccess Google Colaboratory using below URL
 
 `https://colab.research.google.com/`
 
