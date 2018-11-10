@@ -8,4 +8,6 @@
 
 `!git clone https://github.com/nicolas-raoul/selfie-or-not.git`
 
-`%run -i selfie-or-not/run-preprocessed.py`
+`cd selfie-or-not`
+
+`%run -i run-preprocessed.py`
